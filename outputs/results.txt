@@ -1,0 +1,10 @@
+Raw rows: 11253, clean rows: 11197
+Total revenue (INR): 64,679,130
+             revenue  quantity  growth_pct
+order_date                                
+2023        19664080      6391         NaN
+2024        22044480      7030       12.11
+2025        22970570      7569        4.20
+Top product: LED TV (57.8% of revenue)
+2025 test error (MAPE): seasonal naive 12.7% | growth-adjusted 16.1%
+Forecast 2026 revenue (INR): 22,970,570
