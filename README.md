@@ -1,3 +1,11 @@
+## Dashboard
+![Dashboard](Dashboard/Retail%20Sales%20Dashboard.png)
+
+Tableau workbook: `Dashboard/Retail Sales Dashboard.twbx`
+
+## Skills used
+SQL (MySQL 8.0), Python (Pandas, Matplotlib), Excel, Tableau
+
 # Time-Series Sales Forecasting
 
 Retail sales analysis with SQL (MySQL), Python (Pandas, Matplotlib), Excel and Tableau.
@@ -36,10 +44,3 @@ Seasonal naive (same month of the previous year) was chosen because it had a low
 
 ![Forecast](outputs/forecast_2026.png)
 
-## Dashboard
-![Dashboard](Dashboard/Retail%20Sales%20Dashboard.png)
-
-Tableau workbook: `Dashboard/Retail Sales Dashboard.twbx`
-
-## Skills used
-SQL (MySQL 8.0), Python (Pandas, Matplotlib), Excel, Tableau
